@@ -53,8 +53,6 @@ Docker Compose
 ├── spring-boot-app/<br>
 │ ├── Dockerfile<br>
 │ └── src/<br>
-├── redis/<br>
-│ └── redis.conf (optional)<br>
 └── README.md
 
 ## ⚙️Configuration Highlights
